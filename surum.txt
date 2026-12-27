@@ -1,0 +1,3 @@
+surum=5
+sha256=04bef506b6aa9fdba8eca9ed4e3dc935fa55fa6df67284ba1b19cc87a203be35
+not=Ücretsiz hesapta Claude'un cevabı artık bende de çıkabiliyor: sağ tık, Sohbet, Claude uygulamasını pete bağla.

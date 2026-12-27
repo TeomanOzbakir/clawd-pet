@@ -1,3 +1,3 @@
-surum=6
-sha256=93084bcb32ba469a2bb0cc61c2f8ec9246e7a35a8d9a35b171f4307f177c5ba7
-not=Claude uygulamasını pete bağlamak artık tek tık. Yeni sürümü de açılır açılmaz haber veriyorum.
+surum=7
+sha256=1941fb6c8d5c16e0ff7e29c6085b36ac5b8d10e5115835a7cd0d37efb9d0db37
+not=Ücretsiz hesapta izni bir kere istiyorum, sonra sorularını Claude uygulamana kendim soruyorum ve cevaplar burada çıkıyor.

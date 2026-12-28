@@ -1,3 +1,3 @@
-surum=11
-sha256=599b94fd1ab56ba31150b1684749b8fd5ef6cf7d6f98b840d2f3d43b875f8b1a
-not=Yeni görünümüm var: hayalet Pus! Sağ tık, Ayarlar, Görünüm ya da "pus ol" yaz. Eski halim için "eski haline dön".
+surum=12
+sha256=a6e11bf4d356061a5cf946eae8dba87ef14c1c225f76594a1d177920ad31c0a6
+not=Claude uygulamasına kurduğun eklentimi artık hemen fark ediyorum, kurulum penceresini tekrar tekrar açmıyorum. Fark etmezsem "kurdum" yazman yeter.

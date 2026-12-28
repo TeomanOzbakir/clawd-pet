@@ -1,3 +1,3 @@
-surum=9
-sha256=91f7dc62bc7832e75a8a5741256a372da482b1c7710636b901094419c0072e4c
-not=Artık bana istek, fikir ya da hata yazabilirsin: sağ tık, Fikrini yaz. Tarayıcında kısa bir form açılır, hesap gerekmez, adını yazmak sana kalmış.
+surum=10
+sha256=7c80f87512a877346d093a518c7ae5974abff6982e99b0a74520e1f92116c53e
+not=Artık yönü sen seçersin: "sağ duvara tırman", "sola yürü". Komutlar konuşurken de çalışır. Zip'in içinden açarsan masaüstüne yerleşmeyi teklif ederim.

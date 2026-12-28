@@ -1,3 +1,3 @@
-surum=12
-sha256=a6e11bf4d356061a5cf946eae8dba87ef14c1c225f76594a1d177920ad31c0a6
-not=Claude uygulamasına kurduğun eklentimi artık hemen fark ediyorum, kurulum penceresini tekrar tekrar açmıyorum. Fark etmezsem "kurdum" yazman yeter.
+surum=13
+sha256=ce0e950b26f48495e4e555ce062b72d528aee96ae45b51e99cdb6ea1c08e2088
+not=Yeni görünümler: "kurum ol" yaramaz hayalet, "kostüm giy" hayalet kostümü, "çıkartma ol" beyaz kenar. Hepsi sağ tık, Ayarlar altında da var.

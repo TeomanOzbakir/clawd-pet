@@ -1,3 +1,3 @@
-surum=7
-sha256=1941fb6c8d5c16e0ff7e29c6085b36ac5b8d10e5115835a7cd0d37efb9d0db37
-not=Ücretsiz hesapta izni bir kere istiyorum, sonra sorularını Claude uygulamana kendim soruyorum ve cevaplar burada çıkıyor.
+surum=8
+sha256=deaee6c803bf1bf91fbffeb01052f24dfdf575e7fb004ac9fb9ebb1b2578f02d
+not=Artık ücretsiz hesapta da hafızam var: söylediğin kalıcı şeyleri bilgisayarındaki defterime yazıyorum, konuşurken kendi Claude'una da gidiyor. Bakmak ve silmek için sağ tık, Sohbet, Hafıza defterim.
